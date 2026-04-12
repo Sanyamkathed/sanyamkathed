@@ -348,6 +348,30 @@ footer{padding:28px 56px;border-top:1px solid var(--border);display:flex;align-i
   .projects-grid{grid-template-columns:1fr}
   .honours-grid{grid-template-columns:1fr}
 }
+
+/* MOBILE FIX FOR HONOURS SECTION */
+@media (max-width: 800px) {
+  /* Forces the grid into 1 single column */
+  .honours-grid {
+    grid-template-columns: 1fr !important;
+  }
+  
+  /* Forces the card contents to stack vertically instead of side-by-side */
+  .honours-grid .honour-card {
+    flex-direction: column !important;
+    gap: 20px !important;
+  }
+  
+  /* Forces the image container to take up the full width of the phone */
+  .honours-grid .honour-card > div:first-child {
+    width: 100% !important;
+  }
+  
+  /* Centers the small thumbnails underneath the main image */
+  .honours-grid .honour-card > div:first-child > div:last-child {
+    justify-content: center;
+  }
+}
 </style>
 </head>
 <body>
