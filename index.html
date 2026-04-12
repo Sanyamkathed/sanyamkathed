@@ -372,6 +372,23 @@ footer{padding:28px 56px;border-top:1px solid var(--border);display:flex;align-i
     justify-content: center;
   }
 }
+
+  /* JUSTIFY ALL READING TEXT (MOBILE & LAPTOP) */
+.hero-desc, 
+.about-p, 
+.exp-bullets li, 
+.proj-desc, 
+.r-abstract, 
+.honour-desc, 
+.modal-desc-text {
+  text-align: justify !important;
+  text-justify: inter-word !important;
+  
+  /* Prevents ugly white gaps on mobile phones */
+  -webkit-hyphens: auto;
+  -ms-hyphens: auto;
+  hyphens: auto;
+}
 </style>
 </head>
 <body>
