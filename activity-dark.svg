@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" fill="none" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0b1020"/><stop offset="100%" stop-color="#111a33"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+</defs>
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
+  .title { font-size: 17px; font-weight: 700; fill: #e6edf3; }
+  .label { font-size: 13.5px; fill: #c9d1d9; }
+  .value { font-size: 13.5px; font-weight: 700; fill: #e6edf3; }
+  .muted { font-size: 11.5px; fill: #8b96ad; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  @keyframes fade { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+  .draw { animation: draw 2.4s ease-in-out .2s forwards; }@keyframes draw { to { stroke-dashoffset: 0; } }.areafade { opacity: 0; animation: af 1.2s ease-out 1.4s forwards; } @keyframes af { to { opacity: 1; } }.pop { opacity: 0; animation: af .5s ease-out 2.5s forwards; }
+</style>
+<rect x="0.5" y="0.5" width="999" height="299" rx="12" fill="url(#bg)" stroke="#26304d"/>
+<defs>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#22d3ee" stop-opacity=".45"/>
+    <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<text x="25" y="38" class="title fade">Contribution Activity</text>
+<text x="970" y="38" text-anchor="end" class="muted fade" style="font-size:13px"><tspan style="font-weight:700;fill:#e6edf3">1,110</tspan> contributions in the last year · weekly totals</text>
+<line x1="60" y1="250.0" x2="970" y2="250.0" stroke="#1f2944" stroke-dasharray="3 5"/>
+<text x="48" y="254.0" text-anchor="end" class="muted">0</text>
+<line x1="60" y1="220.0" x2="970" y2="220.0" stroke="#1f2944" stroke-dasharray="3 5"/>
+<text x="48" y="224.0" text-anchor="end" class="muted">50</text>
+<line x1="60" y1="190.0" x2="970" y2="190.0" stroke="#1f2944" stroke-dasharray="3 5"/>
+<text x="48" y="194.0" text-anchor="end" class="muted">100</text>
+<line x1="60" y1="160.0" x2="970" y2="160.0" stroke="#1f2944" stroke-dasharray="3 5"/>
+<text x="48" y="164.0" text-anchor="end" class="muted">150</text>
+<line x1="60" y1="130.0" x2="970" y2="130.0" stroke="#1f2944" stroke-dasharray="3 5"/>
+<text x="48" y="134.0" text-anchor="end" class="muted">200</text>
+<line x1="60" y1="100.0" x2="970" y2="100.0" stroke="#1f2944" stroke-dasharray="3 5"/>
+<text x="48" y="104.0" text-anchor="end" class="muted">250</text>
+<line x1="60" y1="70.0" x2="970" y2="70.0" stroke="#1f2944" stroke-dasharray="3 5"/>
+<text x="48" y="74.0" text-anchor="end" class="muted">300</text>
+<text x="95.0" y="272" text-anchor="middle" class="muted">Jan</text>
+<text x="165.0" y="272" text-anchor="middle" class="muted">Feb</text>
+<text x="235.0" y="272" text-anchor="middle" class="muted">Mar</text>
+<text x="322.5" y="272" text-anchor="middle" class="muted">Apr</text>
+<text x="392.5" y="272" text-anchor="middle" class="muted">May</text>
+<text x="480.0" y="272" text-anchor="middle" class="muted">Jun</text>
+<text x="550.0" y="272" text-anchor="middle" class="muted">Jul</text>
+<text x="620.0" y="272" text-anchor="middle" class="muted">Aug</text>
+<text x="707.5" y="272" text-anchor="middle" class="muted">Sep</text>
+<text x="777.5" y="272" text-anchor="middle" class="muted">Oct</text>
+<text x="847.5" y="272" text-anchor="middle" class="muted">Nov</text>
+<text x="935.0" y="272" text-anchor="middle" class="muted">Dec</text>
+<path d="M60.0,250.0 C62.9,250.0 71.7,250.0 77.5,250.0 C83.3,250.0 89.2,250.4 95.0,250.0 C100.8,249.6 106.7,247.6 112.5,247.6 C118.3,247.6 124.2,252.0 130.0,250.0 C135.8,248.0 141.7,235.7 147.5,235.6 C153.3,235.5 159.2,247.0 165.0,249.4 C170.8,251.8 176.7,250.0 182.5,250.0 C188.3,250.0 194.2,249.5 200.0,249.4 C205.8,249.3 211.7,249.3 217.5,249.4 C223.3,249.5 229.2,250.3 235.0,250.0 C240.8,249.7 246.7,247.8 252.5,247.6 C258.3,247.4 264.2,248.4 270.0,248.8 C275.8,249.2 281.7,249.9 287.5,250.0 C293.3,250.1 299.2,249.7 305.0,249.4 C310.8,249.1 316.7,250.7 322.5,248.2 C328.3,245.7 334.2,234.1 340.0,234.4 C345.8,234.7 351.7,247.4 357.5,250.0 C363.3,252.6 369.2,250.0 375.0,250.0 C380.8,250.0 386.7,250.0 392.5,250.0 C398.3,250.0 404.2,250.2 410.0,250.0 C415.8,249.8 421.7,249.6 427.5,248.8 C433.3,248.0 439.2,245.0 445.0,245.2 C450.8,245.4 456.7,249.5 462.5,250.0 C468.3,250.5 474.2,248.4 480.0,248.2 C485.8,248.0 491.7,248.6 497.5,248.8 C503.3,249.0 509.2,249.2 515.0,249.4 C520.8,249.6 526.7,249.9 532.5,250.0 C538.3,250.1 544.2,250.1 550.0,250.0 C555.8,249.9 561.7,249.4 567.5,249.4 C573.3,249.4 579.2,249.9 585.0,250.0 C590.8,250.1 596.7,250.0 602.5,250.0 C608.3,250.0 614.2,250.0 620.0,250.0 C625.8,250.0 631.7,250.0 637.5,250.0 C643.3,250.0 649.2,250.0 655.0,250.0 C660.8,250.0 666.7,250.0 672.5,250.0 C678.3,250.0 684.2,250.5 690.0,250.0 C695.8,249.5 701.7,248.0 707.5,247.0 C713.3,246.0 719.2,245.0 725.0,244.0 C730.8,243.0 736.7,243.8 742.5,241.0 C748.3,238.2 754.2,234.4 760.0,227.2 C765.8,220.0 771.7,210.3 777.5,197.8 C783.3,185.3 789.2,166.3 795.0,152.2 C800.8,138.1 806.7,109.0 812.5,113.2 C818.3,117.4 824.2,171.9 830.0,177.4 C835.8,182.9 841.7,142.2 847.5,146.2 C853.3,150.2 859.2,188.0 865.0,201.4 C870.8,214.8 876.7,222.4 882.5,226.6 C888.3,230.8 894.2,222.7 900.0,226.6 C905.8,230.5 911.7,246.6 917.5,250.0 C923.3,253.4 929.2,247.0 935.0,247.0 C940.8,247.0 946.7,251.7 952.5,250.0 C958.3,248.3 967.1,239.0 970.0,236.8 L970.0,250 L60.0,250 Z" fill="url(#area)" class="areafade"/>
+<path d="M60.0,250.0 C62.9,250.0 71.7,250.0 77.5,250.0 C83.3,250.0 89.2,250.4 95.0,250.0 C100.8,249.6 106.7,247.6 112.5,247.6 C118.3,247.6 124.2,252.0 130.0,250.0 C135.8,248.0 141.7,235.7 147.5,235.6 C153.3,235.5 159.2,247.0 165.0,249.4 C170.8,251.8 176.7,250.0 182.5,250.0 C188.3,250.0 194.2,249.5 200.0,249.4 C205.8,249.3 211.7,249.3 217.5,249.4 C223.3,249.5 229.2,250.3 235.0,250.0 C240.8,249.7 246.7,247.8 252.5,247.6 C258.3,247.4 264.2,248.4 270.0,248.8 C275.8,249.2 281.7,249.9 287.5,250.0 C293.3,250.1 299.2,249.7 305.0,249.4 C310.8,249.1 316.7,250.7 322.5,248.2 C328.3,245.7 334.2,234.1 340.0,234.4 C345.8,234.7 351.7,247.4 357.5,250.0 C363.3,252.6 369.2,250.0 375.0,250.0 C380.8,250.0 386.7,250.0 392.5,250.0 C398.3,250.0 404.2,250.2 410.0,250.0 C415.8,249.8 421.7,249.6 427.5,248.8 C433.3,248.0 439.2,245.0 445.0,245.2 C450.8,245.4 456.7,249.5 462.5,250.0 C468.3,250.5 474.2,248.4 480.0,248.2 C485.8,248.0 491.7,248.6 497.5,248.8 C503.3,249.0 509.2,249.2 515.0,249.4 C520.8,249.6 526.7,249.9 532.5,250.0 C538.3,250.1 544.2,250.1 550.0,250.0 C555.8,249.9 561.7,249.4 567.5,249.4 C573.3,249.4 579.2,249.9 585.0,250.0 C590.8,250.1 596.7,250.0 602.5,250.0 C608.3,250.0 614.2,250.0 620.0,250.0 C625.8,250.0 631.7,250.0 637.5,250.0 C643.3,250.0 649.2,250.0 655.0,250.0 C660.8,250.0 666.7,250.0 672.5,250.0 C678.3,250.0 684.2,250.5 690.0,250.0 C695.8,249.5 701.7,248.0 707.5,247.0 C713.3,246.0 719.2,245.0 725.0,244.0 C730.8,243.0 736.7,243.8 742.5,241.0 C748.3,238.2 754.2,234.4 760.0,227.2 C765.8,220.0 771.7,210.3 777.5,197.8 C783.3,185.3 789.2,166.3 795.0,152.2 C800.8,138.1 806.7,109.0 812.5,113.2 C818.3,117.4 824.2,171.9 830.0,177.4 C835.8,182.9 841.7,142.2 847.5,146.2 C853.3,150.2 859.2,188.0 865.0,201.4 C870.8,214.8 876.7,222.4 882.5,226.6 C888.3,230.8 894.2,222.7 900.0,226.6 C905.8,230.5 911.7,246.6 917.5,250.0 C923.3,253.4 929.2,247.0 935.0,247.0 C940.8,247.0 946.7,251.7 952.5,250.0 C958.3,248.3 967.1,239.0 970.0,236.8" stroke="url(#acc)" stroke-width="3" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" class="draw"/>
+<g class="pop"><circle cx="812.5" cy="113.2" r="5" fill="#22d3ee" stroke="#0b1020" stroke-width="2"/><text x="812.5" y="101.2" text-anchor="middle" class="value" style="font-size:12px">228</text></g>
+</svg>
